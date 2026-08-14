@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Radial Navigation</title>
+  <link rel="shortcut icon" href="../images/fab.png" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="radial-section">
+    <div class="radial-section__inner">
+      <div class="radial-visual" aria-label="Company value navigation">
+        <!--
+          This is the supplied SVG asset, modified only to add interaction hooks.
+          Its original paths, ring, dots and center artwork remain the visual source of truth.
+        -->
+        <object
+          id="radialGraphic"
+          class="radial-visual__svg"
+          data="radial-navigation.svg"
+          type="image/svg+xml"
+          aria-label="Four-part radial navigation"
+        >
+          <p>Your browser does not support interactive SVG objects.</p>
+        </object>
+      </div>
+
+      <section class="radial-content" aria-live="polite" aria-atomic="true">
+        <div id="contentPanel" class="radial-content__panel is-visible">
+          <p id="contentEyebrow" class="radial-content__eyebrow">WHO WE ARE</p>
+          <h2 id="contentHeading" class="radial-content__heading">
+            Built around clarity, expertise and partnership.
+          </h2>
+          <p id="contentDescription" class="radial-content__description">
+            Placeholder content for the “Who We Are” section. Replace this copy with your final brand story, team positioning or company introduction.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
